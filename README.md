@@ -22,6 +22,7 @@
 | [0242-valid-anagram](https://github.com/Abhi2216yadav/practice-LeetCode/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/Abhi2216yadav/practice-LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Abhi2216yadav/practice-LeetCode/tree/master/0567-permutation-in-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/Abhi2216yadav/practice-LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Abhi2216yadav/practice-LeetCode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/Abhi2216yadav/practice-LeetCode/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Abhi2216yadav/practice-LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
