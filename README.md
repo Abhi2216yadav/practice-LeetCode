@@ -9,6 +9,7 @@
 | [2409-count-days-spent-together](https://github.com/Abhi2216yadav/practice-LeetCode/tree/master/2409-count-days-spent-together) |
 | [2965-find-missing-and-repeated-values](https://github.com/Abhi2216yadav/practice-LeetCode/tree/master/2965-find-missing-and-repeated-values) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Abhi2216yadav/practice-LeetCode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [3894-traffic-signal-color](https://github.com/Abhi2216yadav/practice-LeetCode/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -30,6 +31,7 @@
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Abhi2216yadav/practice-LeetCode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/Abhi2216yadav/practice-LeetCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Abhi2216yadav/practice-LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Abhi2216yadav/practice-LeetCode/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -243,6 +245,7 @@
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Abhi2216yadav/practice-LeetCode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Abhi2216yadav/practice-LeetCode/tree/master/2073-time-needed-to-buy-tickets) |
 | [3498-reverse-degree-of-a-string](https://github.com/Abhi2216yadav/practice-LeetCode/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/Abhi2216yadav/practice-LeetCode/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
